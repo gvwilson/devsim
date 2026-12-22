@@ -5,7 +5,7 @@ inspired by the [Curious Duck][duck].
 
 ## Collaborators
 
--   [Elodie Fan](https://github.com/elodiefan)
+-   [Elodie Fan](https://github.com/elodiefan) - Third-year student in Computer Science and Statistics
 -   [Bobby Li](https://github.com/BobbyLee531) - Third-year student in Data Science
 -   [Shimeng Wang](https://github.com/simone0566)
 -   [Greg Wilson](https://github.com/gvwilson)
